@@ -24,16 +24,14 @@ Purr & Paper is a mobile-first, adventure-led cooperative puzzle-platformer in a
 | [Decision log](docs/adr/0001-foundation.md) | Approved and provisional architectural decisions |
 | [AGENTS.md](AGENTS.md) | Instructions for coding assistants and contributors |
 
-## First session
+## Run the project
 
-1. Read the product brief, architecture and workspace setup.
-2. Install Defold and create the empty engine project at the repository root. This pack deliberately does not include an untested `game.project` or assets.
-3. Pin the chosen stable engine release and record actual target devices.
-4. Create a tiny room with a cat placeholder, movement, jump and reset.
-5. Bundle to both phones before expanding content.
+Open [game.project](game.project) in **Defold 1.14.1** and choose **Project → Build**. The starter opens an empty 960×540 landscape window. Its entry point is [main/main.collection](main/main.collection). The desktop launch is verified. The next workspace milestone is to launch debug builds on both target phones and record the results in the [device matrix](docs/11-testing-and-performance.md).
+
+The editor and command-line builder stay outside the repository. Use the matching [Defold 1.14.1 release](https://github.com/defold/defold/releases/tag/1.14.1).
 
 ## Documentation convention
 
 Owner-approved direction is marked **Approved**. Implementation choices not explicitly settled are **Proposed**; unresolved questions are **Open**. A milestone is complete only when its acceptance criteria pass. Update the decision log when a proposed choice changes.
 
-This documentation is a design baseline, not a working engine project. No trademark clearance, device tests or user research interviews have been completed. Sources for research and engine facts appear in the relevant documents.
+Trademark clearance, phone testing and user research interviews are pending. Sources for research and engine facts appear in the relevant documents.

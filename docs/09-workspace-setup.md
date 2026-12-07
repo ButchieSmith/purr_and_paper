@@ -7,7 +7,19 @@
 - Standalone Lua 5.1-compatible interpreter or LuaJIT for pure tests; verify same numeric assumptions as target engine. Optional linting with Luacheck and formatting with StyLua after agreeing configuration; do not require tools until installed and pinned.
 - Art tool of choice (e.g. Krita or Inkscape), a simple audio editor, two actual target phones and a trusted Wi-Fi network.
 
-## Bootstrap checklist
+## Current checkout
+
+The project uses the empty template bundled with Defold 1.14.1. Its logical viewport is 960×540 with a 60 Hz fixed update rate. Both mobile targets use the temporary local identifier `com.example.purrandpaper`. Select an identifier under the owner's control before distribution.
+
+On this Windows workstation the portable editor is at `%LOCALAPPDATA%\Programs\Defold\1.14.1\Defold\Defold.exe`. To reproduce the desktop debug bundle from the repository root in PowerShell, use the matching Bob builder and the editor's Java runtime.
+
+```powershell
+$toolsDir = Join-Path $env:LOCALAPPDATA 'Programs\Defold\1.14.1'
+$java = (Get-ChildItem "$toolsDir\Defold\packages\jdk-*\bin\java.exe").FullName
+& $java -jar "$toolsDir\bob.jar" --platform=x86_64-win32 --variant=debug --archive --bundle-output=dist/windows build bundle
+```
+
+## Original bootstrap checklist
 
 1. Initialize repository (`git init` if not already in a repo). Copy this pack into root, commit documentation as baseline. In Defold Editor create an empty project in a new temporary folder if needed, then copy its generated files to the repo root without overwriting docs. Open `game.project` in Defold.
 2. Record engine version in README; choose a reverse-domain bundle ID under your control (temporary `com.example.purrandpaper` only for local experimentation). Configure landscape/safe area, proposed 960×540 logical viewport, fixed logical ticks, input actions and a bootstrap collection. Do not handwrite unverified engine config keys.
@@ -37,4 +49,4 @@ For Roblox later, learn Luau type annotations and Roblox-specific instances/serv
 
 Use readable `snake_case` for Lua identifiers and filenames; public module APIs receive explicit dependencies; comments document invariants not obvious syntax. Write a short ADR when changing transport, authority, generator algorithm, persistence format or dependencies. Record acceptance evidence (build version, device, reproduction steps, observed result) for milestone closure.
 
-Useful references: [Defold manuals](https://defold.com/manuals/), [Lua](https://defold.com/manuals/lua/), [Roblox Luau](https://create.roblox.com/docs/luau). No engine binaries or working project are included in this documentation pack.
+Useful references: [Defold manuals](https://defold.com/manuals/), [Lua](https://defold.com/manuals/lua/), [Roblox Luau](https://create.roblox.com/docs/luau).

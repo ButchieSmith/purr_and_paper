@@ -1,0 +1,30 @@
+[project]
+title = Purr & Paper
+
+[bootstrap]
+main_collection = /main/main.collectionc
+
+[script]
+shared_state = 1
+
+[display]
+width = 960
+height = 540
+high_dpi = 1
+
+[android]
+package = com.example.purrandpaper
+input_method = HiddenInputField
+
+[physics]
+gravity_y = -1000.0
+scale = 0.01
+
+[html5]
+scale_mode = stretch
+
+[engine]
+fixed_update_frequency = 60
+
+[ios]
+bundle_identifier = com.example.purrandpaper

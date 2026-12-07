@@ -30,7 +30,7 @@ Network integration: loopback, two desktop instances, host phone/client phone, s
 |---|---|---|---|
 | Developer phone (TBD) | TBD | Host and client | Not tested |
 | Partner phone (TBD) | TBD | Host and client | Not tested |
-| Development computer | TBD | Local/loopback | Not tested |
+| Windows x64 development computer | Windows build 26300 | Local | 2026-12-07, Defold 1.14.1 debug. Editor opened the project. Windows bundle loaded the archive, initialized OpenGL and Box2D, and opened a responsive game window. |
 
 ## Manual test script for first vertical slice
 
